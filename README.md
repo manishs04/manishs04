@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋, I'm Manish
 
-<!--
-**manishs04/manishs04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Programmer Analyst @ Cognizant  
+⚙️ Working on ServiceNow, Automation & ITSM  
+☁️ Exploring SRE, Cloud (AWS/GCP), and DevOps  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Java, SQL, JavaScript
+- ServiceNow, REST APIs
+- Docker, Git, MySQL
+- Monitoring, Incident Management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Interests
+- Automation & AI in IT Operations  
+- Scalable system design  
+- Cloud & SRE practices  
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/manish-s-87859b312
